@@ -43,7 +43,7 @@ function ProductCard({ product }) {
                         </div>
                     ) : (
                         <p className="text-white text-sm font-bold mt-2">
-                            {product.price?.toLocaleString()}원
+                            ₩ {product.price?.toLocaleString()}원
                         </p>
                     )}
 

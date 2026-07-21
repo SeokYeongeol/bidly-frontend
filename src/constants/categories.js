@@ -48,11 +48,11 @@ export const CATEGORIES = [
 // 홈 화면 대표 카테고리 (그룹만)
 export const MAIN_CATEGORIES = [
     { label: '전체', value: '' },
-    { label: '전자기기', value: 'LAPTOP' },
-    { label: '의류/패션', value: 'TOP' },
-    { label: '가구/인테리어', value: 'FURNITURE' },
-    { label: '스포츠/레저', value: 'BICYCLE' },
-    { label: '도서/문구', value: 'BOOK' },
-    { label: '취미/수집', value: 'FIGURE' },
+    { label: '전자기기', value: 'ELECTRONICS' },
+    { label: '의류/패션', value: 'FASHION' },
+    { label: '가구/인테리어', value: 'INTERIOR' },
+    { label: '스포츠/레저', value: 'SPORTS' },
+    { label: '도서/문구', value: 'BOOK_STATIONERY' },
+    { label: '취미/수집', value: 'HOBBY' },
     { label: '기타', value: 'ETC' },
 ];

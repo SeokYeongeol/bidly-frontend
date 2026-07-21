@@ -1,15 +1,14 @@
 import { useState } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import axiosInstance from '../api/axiosInstance';
 import useAuthStore from '../store/AuthStore';
-import {getErrorMessage} from "../api/HandleError.js";
+import { getErrorMessage } from '../api/HandleError';
 
 function Login() {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [error, setError] = useState('');
     const [loading, setLoading] = useState(false);
-    const navigate = useNavigate();
     const { login } = useAuthStore();
 
     const handleLogin = async () => {
@@ -22,7 +21,7 @@ function Login() {
             setError('');
             const response = await axiosInstance.post('/auth/login', { email, password });
             login(response.data.accessToken);
-            navigate('/');
+            window.location.href = '/';
         } catch (error) {
             setError(getErrorMessage(error));
         } finally {

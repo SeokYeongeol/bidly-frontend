@@ -94,7 +94,7 @@ function Signup() {
                 rePassword: form.rePassword
             });
             alert('회원가입 완료!');
-            navigate('/login');
+            window.location.href = '/login';
         } catch (error) {
             setError(getErrorMessage(error));
         } finally {
